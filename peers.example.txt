@@ -1,0 +1,12 @@
+# Bu dosyayi "peers.txt" olarak kopyala ve sadece DIGER arkadaslarinin
+# LAN IP'lerini yaz (kendi IP'ni ekleme).
+# Satir basi # olan satirlar yorum sayilir, atlanir.
+#
+# IP ogrenmek icin arkadasinin makinesinde: ipconfig  (IPv4 Address, genelde 192.168.x.x)
+#
+# NOT: GUI versiyonunu kullaniyorsan bu dosyayla ugrasmana gerek yok,
+# peer'lari uygulama icinden "Ekle" ile eklersin, otomatik kaydedilir.
+
+192.168.1.101
+192.168.1.102
+192.168.1.103
